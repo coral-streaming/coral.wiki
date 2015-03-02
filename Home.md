@@ -1,5 +1,5 @@
 # Overview
-Coral is a real-time analytics and data science platform. It transforms streaming events and extract patterns from data via RESTful APIs. Built on Spray, Akka and Spark. It can be used to collect and process events in realtime to provide key insights and enable systems to act in milliseconds. Coral provides a way to define event-driven dataflows by means of RESTful webapi calls. A library of ready-made processing elements is available such as filter, expression, and statistical actors in order to jump start the creation of data streaming processing pipelines. Coral scales to millions of events per second with high availability.
+Coral is a real-time analytics and data science platform. It transforms streaming events and extract patterns from data via RESTful APIs. Built on Spray, Akka and Spark. It can be used to collect and process events in realtime to provide key insights and enable systems to act in milliseconds. Coral provides a way to define event-driven dataflows by means of RESTful webapi calls. A library of ready-made processing elements (aka coral actors) is available for basic functions such as filtering, expressions, database accesses, and statistical operators. Event processing can be defined as a set of run-time coral actors. Coral scales to millions of events per second with high availability.
 
 # Why Coral
 
