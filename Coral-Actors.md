@@ -1,19 +1,24 @@
 # Coral Actors
-The following Coral Actors for stream transformations are defined:
-* GroupByActor
-* HttpClientActor
-* HttpServerActor
-* LookupActor
-* [StatsActor](https://github.com/coral-streaming/coral/wiki/StatsActor)
-* ThresholdActor
-* ZscoreActor
 
-## Creating a Coral Actor
+## Coral actor types
+The following Coral Actors for stream transformations are defined:
+
+name         | class
+:----------- | :----
+`group`      | GroupByActor
+`httpclient` | HttpClientActor
+`httpserver` | HttpServerActor
+`lookup`     | LookupActor
+`stats`      | [StatsActor](https://github.com/coral-streaming/coral/wiki/StatsActor)
+`threshold`  | ThresholdActor
+`zscore`     | ZscoreActor
+
+## Creating a Coral actor
 The JSON to create a Coral Actor contains the following fields:
 
 field     | type     |          | description
 :-------- | :------- | :------- | :------------
-`type`    | string   | required | value="stats"
+`type`    | string   | required | the name of the actor
 `params`  | json     | required | _depends on the actor_
 `timeout` | json     | optional | _timeout JSON_
 `group`   | json     | optional | _group by JSON_
@@ -34,11 +39,18 @@ field | type   |          | description
 ### Example
 Create the statistics actor with a timer action every 60 seconds.
 Group the statistics by the value of the trigger-field `tag`.
-```JSON
+```json
 { "type":"stats",
-  "timeout": { "duration":60, "mode":"continue" },
-  "params": { "field": "amount" },
-  "group": { "by": "tag" }
+  "timeout": {
+    "duration": 60,
+    "mode": "continue"
+  },
+  "params": {
+    "field": "amount"
+  },
+  "group": {
+    "by": "tag"
+  }
 }
 ```
 
