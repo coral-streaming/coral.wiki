@@ -4,6 +4,6 @@ The following Coral Actors for stream transformations are defined:
 * HttpClientActor
 * HttpServerActor
 * LookupActor
-* [StatsActor](StatsActor)
+* [StatsActor](https://github.com/coral-streaming/coral/wiki/StatsActor)
 * ThresholdActor
 * ZscoreActor
