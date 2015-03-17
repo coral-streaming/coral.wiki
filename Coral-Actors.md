@@ -41,3 +41,17 @@ Group the statistics by the value of the trigger-field `tag`.
   "group": { "by": "tag" }
 }
 ```
+
+## Trigger
+#### Example
+```json
+{ "input":
+  { "trigger":
+    { "in":
+      { "type": "actor",
+        "source": 1
+      }
+    }
+  }
+}
+```
