@@ -5,6 +5,7 @@ The following Coral Actors for stream transformations are defined:
 
 name         | class
 :----------- | :----
+`cassandra`  | [CassandraActor](https://github.com/coral-streaming/coral/wiki/CassandraActor)
 `group`      | GroupByActor
 `httpclient` | HttpClientActor
 `httpserver` | HttpServerActor
