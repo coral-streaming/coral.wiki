@@ -10,7 +10,7 @@ name         | class
 `httpserver` | HttpServerActor
 `lookup`     | LookupActor
 `stats`      | [StatsActor](https://github.com/coral-streaming/coral/wiki/StatsActor)
-`threshold`  | ThresholdActor
+`threshold`  | [ThresholdActor](https://github.com/coral-streaming/coral/wiki/ThresholdActor)
 `zscore`     | ZscoreActor
 
 ## Creating a Coral actor
