@@ -42,14 +42,13 @@ An example of a schema is as follows:
   "connected": true,
   "keyspace": "keyspacename",
   "schema": [{
-     "table1": [{
-       "column1": "text",
-       "column2": "int",
-       "column3": "float"
-     }, { "table2": [{
-       "col1": "float",
-       "col2": "int"
-     }]
+     "table1": [
+       { "column1": "text" },
+       { "column2": "int" },
+       { "column3": "float" }], 
+     { "table2": [
+       { "col1": "float" },
+       { "col2": "int" }]
   }]
 }
 ```
