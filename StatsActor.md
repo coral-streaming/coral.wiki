@@ -43,3 +43,6 @@ field |type| description
 
 The state is updated every time a value for the specified field is encountered in the trigger.
 Note that when no events have occurred the count is zero, and other fields are undefined. This is represented as `null` in the JSON representation of the state.
+
+## Collect
+The `StatsActor` does not collect state from other actors.
