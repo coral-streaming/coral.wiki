@@ -17,7 +17,7 @@ field  | type | required   | description
 {
   "type": "zscore",
   "params": {
-    "by": tag,
+    "by": "tag",
     "field": "amount",
     "score" : 6.0
   },
