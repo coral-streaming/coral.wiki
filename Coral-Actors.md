@@ -12,7 +12,7 @@ name         | class
 `lookup`     | LookupActor
 `stats`      | [StatsActor](https://github.com/coral-streaming/coral/wiki/StatsActor)
 `threshold`  | [ThresholdActor](https://github.com/coral-streaming/coral/wiki/ThresholdActor)
-`zscore`     | ZscoreActor
+`zscore`     | [ZscoreActor](https://github.com/coral-streaming/coral/wiki/ZscoreActor)
 
 ## Creating a Coral actor
 The JSON to create a Coral Actor contains the following fields:
