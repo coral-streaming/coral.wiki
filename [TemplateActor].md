@@ -24,11 +24,11 @@ field  | type | required | description
 ...
 
 ## Trigger
-The `StatsActor` only does useful work if the trigger is connected.
+The `...` only does useful work if the trigger is connected.
 The actor gathers values supplied by the field specified in the parameters.
 
 ## Emit
-The `StatsActor` emits nothing. Only the state provides information.
+The `...` emits nothing. Only the state provides information.
 
 ## State
 The `<name>` keeps the following as state:
