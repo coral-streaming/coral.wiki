@@ -6,10 +6,11 @@ The following Coral Actors for stream transformations are defined:
 name         | class
 :----------- | :----
 `cassandra`  | [CassandraActor](https://github.com/coral-streaming/coral/wiki/CassandraActor)
+`fsm`        | FsmActor
 `group`      | GroupByActor
 `httpclient` | [HttpClientActor](https://github.com/coral-streaming/coral/wiki/HttpClientActor)
 `httpserver` | [HttpServerActor](https://github.com/coral-streaming/coral/wiki/HttpServerActor)
-`lookup`     | LookupActor
+`lookup`     | [LookupActor](https://github.com/coral-streaming/coral/wiki/LookupActor)
 `stats`      | [StatsActor](https://github.com/coral-streaming/coral/wiki/StatsActor)
 `threshold`  | [ThresholdActor](https://github.com/coral-streaming/coral/wiki/ThresholdActor)
 `zscore`     | [ZscoreActor](https://github.com/coral-streaming/coral/wiki/ZscoreActor)
