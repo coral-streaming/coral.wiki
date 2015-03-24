@@ -5,10 +5,10 @@ The `CassandraActor` is a [Coral Actor](https://github.com/coral-streaming/coral
 The creation JSON of the CassandraActor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `type: cassandra"`.
 The `params` value is a JSON with a single field:
 
-field  | type |    | description
+field  | type | required | description
 :----- | :---- | :--- | :------------
-`seeds` | List[String] | required | A JSON list of the IP addresses of seed nodes
-`keyspace` | String | required | The name of the keyspace to connect to initially
+`seeds` | List[String] | yes| A JSON list of the IP addresses of seed nodes
+`keyspace` | String | yes| The name of the keyspace to connect to initially
 
 #### Creation example
 ```json
