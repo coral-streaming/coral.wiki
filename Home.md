@@ -24,7 +24,7 @@ Given our unique set of requirements we decided to develop our own distributed C
 
 # Coral Streaming Analytics
 
-Coral's real time analytics data pipeline consists of loosely actors. An actor is a share-nothing processing element which receive and emits messages via messages mailboxes. Data is transfered between actors has binary json, and each actor interpret the relevant part of the message according to its given configuration.Each actor is functionally separate from its neighboring actors. Events are transported asynchronously across a pipeline of loosely coupled actors. This provides a better scaling model with higher reliability and scalability. The topology can be changed without restarting the cluster.
+Coral's real time analytics data pipeline consists of loosely coupled [actors](https://github.com/coral-streaming/coral/wiki/Coral-Actors). An actor is a share-nothing processing element which receive and emits messages via messages mailboxes. Data is transfered between actors has binary json, and each actor interpret the relevant part of the message according to its given configuration.Each actor is functionally separate from its neighboring actors. Events are transported asynchronously across a pipeline of loosely coupled actors. This provides a better scaling model with higher reliability and scalability. The topology can be changed without restarting the cluster.
 
 
 # Architecture
