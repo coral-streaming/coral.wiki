@@ -7,7 +7,7 @@ The `params` value is a JSON:
 
 field  | type | required | description
 :----- | :---- | :--- | :------------
-`$name` | integer/float/string, |yes or no| 
+`...` | integer/float/string, |yes or no| 
 
 #### Example
 ```json
