@@ -5,9 +5,9 @@ The `StatsActor` (statistics actor) is a [Coral Actor](https://github.com/coral-
 The creation JSON of the stats actor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `type: "stats"`.
 The `params` value is a JSON with a single field:
 
-field  | type |    | description
+field  | type | required | description
 :----- | :---- | :--- | :------------
-`field` | string | required | the name of the field in the trigger-JSON to monitor
+`field` | string | yes| the name of the field in the trigger-JSON to monitor
 
 #### Example
 ```json
