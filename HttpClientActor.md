@@ -2,7 +2,7 @@
 The `HttpClientActor` (HTTP client) is a [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) that can post information to a specified URL.
 
 ## Creating a HttpClientActor
-The creation JSON of the HttpClientActor actor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `type: "httpclient"`. This is the only field in the creating JSON for this actor.
+The creation JSON of the HttpClientActor actor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `"type": "httpclient"`. This is the only field in the creating JSON for this actor.
 The `params` field has the following value:
 
 field  | type | required | description
