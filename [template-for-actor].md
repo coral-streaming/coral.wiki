@@ -28,7 +28,7 @@ The `$name` only does useful work if the trigger is connected.
 The actor ...
 
 ## Emit
-The `...` emits ...
+The `$name` emits ...
 
 ## State
 The `$name` keeps the following as state:
@@ -44,3 +44,4 @@ The state is updated every time a value for the specified field is encountered i
 The `$name` collects ...
 
 ## Timer
+The `$name` 
