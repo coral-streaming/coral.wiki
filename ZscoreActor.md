@@ -26,12 +26,14 @@ field  | type | required   | description
 This will create a Z-score component monitoring the field _amount_. Outliers are defined to be more than 6 sd from the average.
 
 ## Trigger
-
+The `ZscoreActor` accepts as trigger a JSON with a value for the specified field.
 
 ## Emit
-
+The `ZscoreActor` emits the input but only when the value is considered an outlier (see below)
 
 ## State
 The `ZscoreActor` keeps no state.
 
 ## Collect
+The `ZscoreActor` collects state from the `StatsActor` for the field it monitors.
+The count, average and standard deviation values are used to determine whether or not the trigger value is an outlier.
