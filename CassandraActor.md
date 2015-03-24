@@ -2,7 +2,7 @@
 The `CassandraActor` is a [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) that enables communication with a Cassandra database. The actor receives queries in the trigger field, and emits data through its emit function. All valid CQL queries can be executed, including creating keyspaces and inserting, deleting and updating values.
 
 ## Creating a CassandraActor
-The creation JSON of the CassandraActor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `type: cassandra"`.
+The creation JSON of the CassandraActor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `"type": "cassandra"`.
 The `params` value is a JSON with a single field:
 
 field  | type | required | description
