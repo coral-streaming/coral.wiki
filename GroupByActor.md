@@ -1,17 +1,13 @@
 # GroupByActor
-The `GroupByActor` is a [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) that can partition an event stream
+The `GroupByActor` is a technical [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) that can partition an event stream. Aggregating actors can then operate on part of the stream. The `GroupByActor` will relay messages to the correct actor, and create them if necessary.
 
 ## Creating a GroupByActor
-The `GroupByActor` is not created directly, but c
-
-field  | type | required | description
-:----- | :---- | :--- | :------------
-`...` | integer/float/string, |yes or no| 
+The `GroupByActor` is not created directly. An if an actor that supports grouping has the group by field specified in it's constructor a GroupByActor will be created. The `GroupByActor` can create the required actor for distinct value of the group by field.
 
 #### Example
 ```json
 {
-  "type": "$type",
+  "type": "stats",
   "params": {
     "field": "amount"
   },
@@ -20,27 +16,21 @@ field  | type | required | description
   }
 }
 ```
-...
+
+In this example, logically, a `StatsActor` is being created partioned by the field 'tag'. Technically, a `GroupByActor` is created. An actual instance of the `StatsActor` is only created when there is in the trigger JSON a field 'tag' containing a new value not encountered before.
 
 ## Trigger
-The `$name` only does useful work if the trigger is connected.
-The actor ...
+The `GroupByActor` reads the value of the group by field from the trigger JSON. If such a field is found, the JSON will be relayed as trigger for the corresponding underlying actor. For a newly encountered value a new actor will be created.
+If the group by field is not found, nothing is done.
 
 ## Emit
-The `$name` emits ...
+The `GroupByActor` does not emit anything itself. However, underlying actors may emit.
 
 ## State
-The `$name` keeps the following as state:
-
-field |type| description
-:--- | :--- | :---
-`something` | integer/float/string | some description
-`avg` | float | the average value
-
-The state is updated every time a value for the specified field is encountered in the trigger ...
+The `GroupByActor` does not keep state. However, if underlying actors do keep state, this state can be collected from the `GroupByActor`.
 
 ## Collect
-The `$name` collects ...
+The `GroupByActor` does not collect state from other actors. The underlying actors however may do so.
 
 ## Timer
-The `$name` 
+The `GroupByActor` does not itself have a timer function implemented. The underlying actors however can have timer functions.
