@@ -3,40 +3,44 @@
 ## Coral actor types
 The following Coral Actors for stream transformations are defined:
 
-name         | class
-:----------- | :----
-`cassandra`  | [CassandraActor](https://github.com/coral-streaming/coral/wiki/CassandraActor)
-`fsm`        | FsmActor
-`group`      | [GroupByActor](https://github.com/coral-streaming/coral/wiki/GroupByActor)
-`httpclient` | [HttpClientActor](https://github.com/coral-streaming/coral/wiki/HttpClientActor)
-`httpserver` | [HttpServerActor](https://github.com/coral-streaming/coral/wiki/HttpServerActor)
-`lookup`     | [LookupActor](https://github.com/coral-streaming/coral/wiki/LookupActor)
-`stats`      | [StatsActor](https://github.com/coral-streaming/coral/wiki/StatsActor)
-`threshold`  | [ThresholdActor](https://github.com/coral-streaming/coral/wiki/ThresholdActor)
-`zscore`     | [ZscoreActor](https://github.com/coral-streaming/coral/wiki/ZscoreActor)
+name         | class | description
+:----------- | :---- | :----------
+`cassandra`  | [CassandraActor](https://github.com/coral-streaming/coral/wiki/CassandraActor) | connect to a Cassandra datasource
+`fsm`        | [FsmActor](https://github.com/coral-streaming/coral/wiki/FsmActor) | select a state according to key
+`group`      | [GroupByActor](https://github.com/coral-streaming/coral/wiki/GroupByActor) | partition the stream
+`httpclient` | [HttpClientActor](https://github.com/coral-streaming/coral/wiki/HttpClientActor) | post to a service URL
+`httpserver` | [HttpServerActor](https://github.com/coral-streaming/coral/wiki/HttpServerActor) | read an HTTP stream
+`lookup`     | [LookupActor](https://github.com/coral-streaming/coral/wiki/LookupActor) | find data for a key value
+`stats`      | [StatsActor](https://github.com/coral-streaming/coral/wiki/StatsActor) | accumulate some basic statistics
+`threshold`  | [ThresholdActor](https://github.com/coral-streaming/coral/wiki/ThresholdActor) | emit only when a specified field value exceeds a threshold
+`zscore`     | [ZscoreActor](https://github.com/coral-streaming/coral/wiki/ZscoreActor) | determine if a value is an outlier according to the Z-score statistic
 
 ## Creating a Coral actor
 The JSON to create a Coral Actor contains the following fields:
 
-field     | type     |          | description
+field     | type     | required | description
 :-------- | :------- | :------- | :------------
-`type`    | string   | required | the name of the actor
-`params`  | json     | required | _depends on the actor_
-`timeout` | json     | optional | _timeout JSON_
-`group`   | json     | optional | _group by JSON_
+`type`    | string   | yes | the name of the actor
+`params`  | json     | yes | _depends on the actor_
+`timeout` | json     | no | _timeout JSON_
+`group`   | json     | no | _group by JSON_
 
 The _timeout JSON_ is defined as follows:
 
-field | type |      | description
+field | type | required | description
 :---- | :--- | :--- | :---------
-`mode`     | string | required | "continue" for continuing timer events; "exit" for act-once timer behavior
-`duration` | string | required | the duration of the timer in seconds
+`mode`     | string | yes | "continue" for continuing timer events; "exit" for act-once timer behavior
+`duration` | string | yes | the duration of the timer in seconds
+
+The timeout definition will determine how the timer function of an actor (if defined) is triggered.
 
 The _group by JSON_ is defined with a single field:
 
-field | type   |          | description
+field | type   | required | description
 :---- | :----- | :------- | :---------
-`by`  | string | required | the value is the name of a field in the stream JSON
+`by`  | string | yes | the value is the name of a field in the stream JSON
+
+Having a group by field defined will invoke the (GroupByActor)[https://github.com/coral-streaming/coral/wiki/GroupByActor] to partition the stream and control the creation of underlying actors for each partition.
 
 ### Example
 Create the statistics actor with a timer action every 60 seconds.
