@@ -7,8 +7,8 @@ name         | class
 :----------- | :----
 `cassandra`  | [CassandraActor](https://github.com/coral-streaming/coral/wiki/CassandraActor)
 `group`      | GroupByActor
-`httpclient` | [HttpClientActor](https://github.com/coral-streaming/coral/wiki/HttpClient)
-`httpserver` | [HttpServerActor](https://github.com/coral-streaming/coral/wiki/HttpServer)
+`httpclient` | [HttpClientActor](https://github.com/coral-streaming/coral/wiki/HttpClientActor)
+`httpserver` | [HttpServerActor](https://github.com/coral-streaming/coral/wiki/HttpServerActor)
 `lookup`     | LookupActor
 `stats`      | [StatsActor](https://github.com/coral-streaming/coral/wiki/StatsActor)
 `threshold`  | [ThresholdActor](https://github.com/coral-streaming/coral/wiki/ThresholdActor)
