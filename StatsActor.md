@@ -2,7 +2,7 @@
 The `StatsActor` (statistics actor) is a [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) that gathers a single real valued measurement from a stream of events. It saves a number of statistics as state.
 
 ## Creating a StatsActor
-The creation JSON of the stats actor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `type: "stats"`.
+The creation JSON of the stats actor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `"type": "stats"`.
 The `params` value is a JSON with a single field:
 
 field  | type | required | description
