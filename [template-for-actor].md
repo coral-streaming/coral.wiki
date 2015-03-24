@@ -1,8 +1,8 @@
-# $ActorName
+# $name
 The `$name` ... is a [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) that ...
 
-## Creating a ...
-The creation JSON of the ... actor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `type: "$type"`.
+## Creating a $name
+The creation JSON of the `$name` actor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `type: "$type"`.
 The `params` value is a JSON:
 
 field  | type | required | description
