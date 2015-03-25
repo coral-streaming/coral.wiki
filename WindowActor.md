@@ -9,47 +9,53 @@ field  | type |    | description
 :----- | :---- | :--- | :------------
 `method` | String | required | The method of windowing to use, either "count" or "time"
 `number` | Int | required | The number of seconds (in the case of method == "time") or number of events (in the case of method == "count")
-`sliding` | Int | not required | The number of events a window should slide. For instance, when 
+`sliding` | Int | not required | The number of events a window should slide. For instance, when sliding == 1, the window moves 1 event every time an event has been received.
 
 #### Creation example
 ```json
 {
-  "type": "cassandra",
-  "seeds": ["10.0.0.1", "10.0.0.2"],
-  "keyspace": "keyspacename"
+  "type": "window",
+  "params": {
+    "method": "count",
+    "number": 3,
+    "sliding": 1
 }
 ```
-This will create a CassandraActor connecting to any of the nodes 10.0.0.1 or 10.0.0.2 to keyspace "keyspacename".
+This will create a WindowActor that waits until it receives 3 JSON objects, then emits these 3. Then, if a new event comes in, it moves the window in its entirety, as in the following example:
+
+```json
+{
+   "data": [
+      { "name": "object1" },
+      { "name": "object2" },
+      { "name": "object3" }
+   ]
+}
+```
+
+Then, object4 comes in, and the WindowActor emits the following: 
+
+```json
+{
+   "data": [
+      { "name": "object2" },
+      { "name": "object3" },
+      { "name": "object4" }
+   ]
+}
+```
 
 ## Trigger
-The `CassandraActor` only executes CQL statements on request through the shunt procedure (a single trigger-emit redirected to a requesting actor).
+The `WindowActor` is triggered by any incoming JSON event. It does not care about the structure of the JSON objects received, they can even be all different.
 
 ## Emit
-The `CassandraActor` emits a JSON object which format depends on the type of query and the result of the query.
-When the query is 
+When the right number of objects is collected, a list is emitted as in the example above. If method == "time", the `WindowActor` waits that amount of time and then emits what it has collected, if anything.
 
 ## State
-The `CassandraActor` returns its state as follows:
+The `WindowActor` returns its state as follows:
 
 field |type| description
 :--- | :--- | :---
-`connected` | boolean | Whether there is still an active connection to the Cassandra database at the time of collecting the state.
-`keyspace` | String | The name of the keyspace the actor is currently connected to.
-`schema` | Array | A JSON representation of the schema of the keyspace currently connected to.
-
-An example of a schema is as follows:
-```json
-{
-  "connected": true,
-  "keyspace": "keyspacename",
-  "schema": [{
-     "table1": [
-       { "column1": "text" },
-       { "column2": "int" },
-       { "column3": "float" }], 
-     { "table2": [
-       { "col1": "float" },
-       { "col2": "int" }]
-  }]
-}
-```
+`method` | String | "count" or "time" as set in the constructor
+`number` | Int | The number of objects or the number of seconds of the window.
+`sliding` | Array | The amount of objects or the amount of seconds the window slides every time.
