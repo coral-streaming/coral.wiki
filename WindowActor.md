@@ -2,7 +2,7 @@
 The `WindowActor` is a [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) that enables windowing of events based on count or time. The actor receives individual events but, depending on the settings, waits until a certain time or a certain number of events have been received and then emits a list of the received items.
 
 ## Creating a WindowActor
-The creation JSON of the WindowActor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `type: window"`.
+The creation JSON of the WindowActor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `type: "window"`.
 The `params` value is a JSON with a single field:
 
 field  | type |    | description
