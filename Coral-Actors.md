@@ -14,6 +14,7 @@ name         | class | description
 `stats`      | [StatsActor](https://github.com/coral-streaming/coral/wiki/StatsActor) | accumulate some basic statistics
 `threshold`  | [ThresholdActor](https://github.com/coral-streaming/coral/wiki/ThresholdActor) | emit only when a specified field value exceeds a threshold
 `zscore`     | [ZscoreActor](https://github.com/coral-streaming/coral/wiki/ZscoreActor) | determine if a value is an outlier according to the Z-score statistic
+`window`     | [WindowActor](https://github.com/coral-streaming/coral/wiki/WindowActor) | collect input objects and emit only when reaching a certain number of time
 
 ## Creating a Coral actor
 The JSON to create a Coral Actor contains the following fields:
