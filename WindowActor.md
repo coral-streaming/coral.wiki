@@ -21,7 +21,7 @@ field  | type |    | description
     "sliding": 1
 }
 ```
-This will create a WindowActor that waits until it receives 3 JSON objects, then emits these 3. Then, if a new event comes in, it moves the window in its entirety, as in the following example:
+This will create a WindowActor that waits until it receives 3 JSON objects, then emits these 3. Then, if a new event comes in, it moves the window, as in the following example:
 
 ```json
 {
