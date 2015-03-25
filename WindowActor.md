@@ -8,8 +8,8 @@ The `params` value is a JSON with a single field:
 field  | type |    | description
 :----- | :---- | :--- | :------------
 `method` | String | required | The method of windowing to use, either "count" or "time"
-`number` | Int | required | The number of seconds (in the case of method == "time") or number of events (in the case of method == "count")
-`sliding` | Int | not required | The number of events a window should slide. For instance, when sliding == 1, the window moves 1 event every time an event has been received.
+`number` | Int | required | The number of milliseconds (in the case of method == "time") or number of events (in the case of method == "count")
+`sliding` | Int | not required | The number of events a window should slide. For instance, when sliding == 1, the window moves 1 event every time an event has been received. In the case of method == "time", sliding should be specified in milliseconds.
 
 #### Creation example
 ```json
