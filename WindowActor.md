@@ -58,4 +58,4 @@ field |type| description
 :--- | :--- | :---
 `method` | String | "count" or "time" as set in the constructor
 `number` | Int | The number of objects or the number of seconds of the window.
-`sliding` | Array | The amount of objects or the amount of seconds the window slides every time.
+`sliding` | Array | The amount of objects or the amount of milliseconds the window slides every time.
