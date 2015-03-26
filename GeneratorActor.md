@@ -3,7 +3,7 @@ The `GeneratorActor` is a [Coral Actor](https://github.com/coral-streaming/coral
 
 ## Creating a GeneratorActor
 The creation JSON of the GeneratorActor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `type: "generator"`.
-The `params` value is a JSON with a single field:
+The `params` value is a JSON with the following fields:
 
 field  | type |    | description
 :----- | :---- | :--- | :------------
