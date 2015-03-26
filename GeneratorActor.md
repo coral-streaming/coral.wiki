@@ -1,1 +1,70 @@
-joj
+# GeneratorActor
+The `GeneratorActor` is a [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) that enables the generation of data based on a JSON input template. The JSON input template defines the fields and structure of the JSON object to emit, and the values of the JSON template define the distribution of the data to generate.
+
+## Creating a GeneratorActor
+The creation JSON of the GeneratorActor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `type: "generator"`.
+The `params` value is a JSON with a single field:
+
+field  | type |    | description
+:----- | :---- | :--- | :------------
+`format` | JObject | required | The object to return. The complete object will be returned as the top-level JSON object.
+`timer`: `rate` | Int | required | The number of objects to generate per second
+`timer`: `times` | Int | optional | The total number of objects to generate. After this number is reached, output is stopped.
+`timer`: `delay` | Int | optional | The number of milliseconds to wait until the first object is emitted. Not required, if no delay is given, a delay of 0 milliseconds is used.
+
+#### Creation example
+```json
+{
+  "type": "generator",
+  "format": {
+    "field1": "N(100, 10)",
+    "field2": "['a', 'b', 'c']",
+    "field3": {
+       "nested1": "U(100)",
+       "nested2": "U(20.3)",
+       "nested3": "N(20.5, 5.2)"
+    }
+  }, "timer": {
+    "rate": 10,
+    "times": 100,
+    "delay": 1000
+}
+```
+This will create a GeneratorActor that emits 10 objects per second, of which a couple of examples follow:
+
+```json
+{
+  "field1": 82.85,
+  "field2": "a",
+  "field3": {
+     "nested1": 57.42,
+     "nested2": 4.75,
+     "nested3": 18.97
+  }
+}
+```
+
+Next, the following object may be emitted:
+
+```json
+{
+  "field1": 113.45,
+  "field2": "b",
+  "field3": {
+     "nested1": 25.18,
+     "nested2": 12.8,
+     "nested3": 17.85
+  }
+}
+```
+
+It waits 1 second before emitting the first object. When it has emitted 100 objects, it stops.
+
+## Trigger
+The `GeneratorActor` is not triggered by external events, but rather generates data completely autonomously.
+
+## Emit
+The `GeneratorActor` emits data based on the `rate` parameter. When `rate` == 10, it emits an object every 100 milliseconds.
+
+## State
+The `GeneratorActor` does not have any state.
