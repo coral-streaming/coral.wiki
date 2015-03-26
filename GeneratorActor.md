@@ -7,10 +7,17 @@ The `params` value is a JSON with a single field:
 
 field  | type |    | description
 :----- | :---- | :--- | :------------
-`format` | JObject | required | The object to return. The complete object will be returned as the top-level JSON object.
+`format` | JObject | required | The object to return. The complete object will be returned as the top-level JSON object. The fields of the object define the function according to which the data is generated.
 `timer`: `rate` | Int | required | The number of objects to generate per second
 `timer`: `times` | Int | optional | The total number of objects to generate. After this number is reached, output is stopped.
 `timer`: `delay` | Int | optional | The number of milliseconds to wait until the first object is emitted. Not required, if no delay is given, a delay of 0 milliseconds is used.
+
+The `GeneratorActor` currently has three different generator functions:
+name | format  | description | example
+:----- | :---- | :--- | :------------
+Normal | `N(mu, sigma)` | Samples a value from the normal distribution as given by the mu (average) and sigma (standard deviation) parameters. | `N(100.2, 53.8)`
+Uniform | `U(max)` | Samples a value from a uniform distribution from 0 to `max` | `U(42)`
+List choice | `['string','string','string']` | Samples a value uniformly from any of the given string choices. | `['a','b','c']`
 
 #### Creation example
 ```json
