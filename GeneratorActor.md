@@ -69,7 +69,7 @@ Next, the following object may be emitted:
 Because delay is set to 1000 milliseconds, it waits 1 second before emitting the first object. When it has emitted 100 objects, it stops.
 
 ## Trigger
-The `GeneratorActor` is not triggered by external events, but rather generates data completely autonomously.
+The `GeneratorActor` is not triggered by external events, but rather generates data autonomously.
 
 ## Emit
 The `GeneratorActor` emits data based on the `rate` parameter. When `rate` == 10, it emits an object every 100 milliseconds.
