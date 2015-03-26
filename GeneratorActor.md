@@ -13,6 +13,7 @@ field  | type |    | description
 `timer`: `delay` | Int | optional | The number of milliseconds to wait until the first object is emitted. Not required, if no delay is given, a delay of 0 milliseconds is used.
 
 The `GeneratorActor` currently has three different generator functions:
+
 name | format  | description | example
 :----- | :---- | :--- | :------------
 Normal | `N(mu, sigma)` | Samples a value from the normal distribution as given by the mu (average) and sigma (standard deviation) parameters. | `N(100.2, 53.8)`
