@@ -75,4 +75,12 @@ The `GeneratorActor` is not triggered by external events, but rather generates d
 The `GeneratorActor` emits data based on the `rate` parameter. When `rate` == 10, it emits an object every 100 milliseconds.
 
 ## State
-The `GeneratorActor` does not have any state.
+The state of the `GeneratorActor` returns the following fields:
+
+field  | type | description
+:----- | :---- | :------------
+`rate` | JObject | The number of objects per second that will be emitted.
+`times` | Int | The maximum number of objects to emit.
+`delay` | Int | The number of milliseconds that the actor has waited before emitting the first object.
+`format` | Int | The format that was specified in the constructor.
+`count` | Int | The total number of objects emitted until now.
