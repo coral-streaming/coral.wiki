@@ -27,10 +27,10 @@ The `UnlistActor` is triggered by an object that contains an array, as follows:
 ```json
 { 
    "data": [
-      { "name": "object1" },
-      { "name": "object2" },
-      { "name": "object3" },
-      { "name": "object4" }
+      { "name1": "object1" },
+      { "name2": "object2" },
+      { "name3": "object3" },
+      { "name4": "object4" }
    ] 
 }
 ```
