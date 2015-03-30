@@ -1,10 +1,10 @@
 # Contents
 1. [Introduction][introduction]
 2. [Overview][overview]
-3. [Why Coral?][whycoral]
-4. [Coral Streaming Analytics][coralstreaming]
-5. [Architecture][architecture]
-6. [Actors][actors]
+    2.1. [Why Coral?][whycoral]
+    2.2. [Coral Streaming Analytics][coralstreaming]
+    2.3. [Architecture][architecture]
+    2.4. [Actors][actors]
 
 [introduction]: https://github.com/coral-streaming/coral/wiki
 [overview]: https://github.com/coral-streaming/coral/wiki
