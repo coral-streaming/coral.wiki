@@ -18,9 +18,9 @@
 [home]: https://github.com/coral-streaming/coral/wiki
 [introduction]: https://github.com/coral-streaming/coral/wiki/Introduction
 [overview]: https://github.com/coral-streaming/coral/wiki/Overview
-[whycoral]: https://github.com/coral-streaming/coral/wiki/WhyCoral
-[coralstreaming]: https://github.com/coral-streaming/coral/wiki/CoralStreaming
-[architecture]: https://github.com/coral-streaming/coral/wiki/Architecture
+[whycoral]: https://github.com/coral-streaming/coral/wiki#why-coral
+[coralstreaming]: https://github.com/coral-streaming/coral/wiki#coral-streaming-analytics
+[architecture]: https://github.com/coral-streaming/coral/wiki#architecture
 [actors]: https://github.com/coral-streaming/coral/wiki/Actors
 [cassandraactor]: https://github.com/coral-streaming/coral/wiki/CassandraActor
 [generatoractor]: https://github.com/coral-streaming/coral/wiki/GeneratorActor
