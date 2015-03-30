@@ -1,6 +1,5 @@
 # Contents
 1. [Home][home]
-1. [Introduction][introduction]
 2. [Overview][overview]
   * [Why Coral?][whycoral]
   * [Coral Streaming Analytics][coralstreaming]
