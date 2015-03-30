@@ -1,6 +1,6 @@
 # Contents
 1. Introduction
-   1.1 subheader
+1.1 subheader
 2. Overview
 3. Why Coral
 4. Coral Streaming Analytics
