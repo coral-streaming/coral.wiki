@@ -22,7 +22,7 @@
 [coralstreaming]: https://github.com/coral-streaming/coral/wiki/CoralStreaming
 [architecture]: https://github.com/coral-streaming/coral/wiki/Architecture
 [actors]: https://github.com/coral-streaming/coral/wiki/Actors
-[cassandraactor]: https://github.com/coral-streaming/coral/wiki/CassandraActotr
+[cassandraactor]: https://github.com/coral-streaming/coral/wiki/CassandraActor
 [generatoractor]: https://github.com/coral-streaming/coral/wiki/GeneratorActor
 [groupbyactor]: https://github.com/coral-streaming/coral/wiki/GroupByActor
 [httpclientactor]: https://github.com/coral-streaming/coral/wiki/HttpClientActor
