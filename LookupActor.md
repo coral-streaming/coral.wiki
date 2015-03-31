@@ -40,7 +40,7 @@ If this is the input:
 }
 ```
 
-Then enrich will emit this output:
+Then `enrich` will emit this output:
 ```json
 {
    "city": "amsterdam",
