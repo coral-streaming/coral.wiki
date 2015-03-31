@@ -76,10 +76,10 @@ The `function` of the `LookupActor` determines what is emitted.
 ##### enrich
 The function `enrich` always emits the originig JSON. If lookup values are found these are added to the original JSON.
 
-#### filter
+##### filter
 The function `filter` emits the unenriched, original JSON when it is found in the lookup table. If it is not found, nothing is emitted.
 
-#### check
+##### check
 The function `check` emits the lookup value when it is found, otherwise, nothing is emitted.
 
 ## State
