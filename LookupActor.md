@@ -63,7 +63,7 @@ If the function is set to `filter`, the output is
 
 but only if the "city" key is found in the lookup map. If it is not found, the input object is not emitted.
 
-In the case of "check", the output is the looked up object if it exists, else, nothing is emitted:
+In the case of `check`, the output is the looked up object if it exists, else, nothing is emitted:
 ```json
 {
    "country": "netherlands",
