@@ -15,6 +15,8 @@
   * [UnlistActor][unlistactor]
   * [WindowActor][windowactor]
   * [ZscoreActor][zscoreactor]
+  * [FsmActor[fsmactor]
+
 [home]: https://github.com/coral-streaming/coral/wiki
 [introduction]: https://github.com/coral-streaming/coral/wiki/Introduction
 [overview]: https://github.com/coral-streaming/coral/wiki/Overview
@@ -32,3 +34,4 @@
 [unlistactor]: https://github.com/coral-streaming/coral/wiki/UnlistActor
 [windowactor]: https://github.com/coral-streaming/coral/wiki/WindowActor
 [zscoreactor]: https://github.com/coral-streaming/coral/wiki/ZscoreActor
+[fsmactor]: https://github.com/coral-streaming/coral/wiki/FsmActor
