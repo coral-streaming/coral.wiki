@@ -41,7 +41,7 @@ enrich:
 
 ```json
 {
-   "city": amsterdam",
+   "city": "amsterdam",
    "otherdata": "irrelevant",
    "somevalue": 10,
    "country": "netherlands",
