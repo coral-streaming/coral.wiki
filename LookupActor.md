@@ -7,9 +7,11 @@ The `params` value contains the following fields:
 
 field  | type | required | description
 :----- | :---- | :--- | :------------
-`key` | string |yes| name of the key field
+`key` | string | yes | name of the key field
 `lookup` | JSON object | yes | the lookup table
 `function` | string | yes | "enrich", "filter" or "check"
+
+The `function` field in the constructor defines the behavior of the `LookupActor`.
 
 #### Example
 ```json
@@ -27,8 +29,9 @@ field  | type | required | description
 ```
 
 This `LookUpActor` will now wait for any incoming trigger messages and will look at the "city" field. 
-It will merge the "country" and "population" fields into the output message since "function" is set to "enrich":
+It will merge the "country" and "population" fields into the output message since "function" is set to "enrich".
 
+If this is the input:
 ```json
 {
   "city": "amsterdam",
@@ -37,8 +40,7 @@ It will merge the "country" and "population" fields into the output message sinc
 }
 ```
 
-enrich: 
-
+Then enrich will emit this output:
 ```json
 {
    "city": "amsterdam",
@@ -49,7 +51,7 @@ enrich:
 }
 ```
 
-filter:
+If the function is set to `filter`, the output is
 
 ```json
 {
@@ -59,7 +61,9 @@ filter:
 }
 ```
 
-check:
+but only if the "city" key is found in the lookup map. If it is not found, the input object is not emitted.
+
+In the case of "check", the output is the looked up object if it exists, else, nothing is emitted:
 ```json
 {
    "country": "netherlands",
