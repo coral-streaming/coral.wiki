@@ -1,5 +1,5 @@
 # GroupByActor
-The `GroupByActor` is a technical [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) that can partition an event stream based on unique values of an input field. The `GroupByActor` will relay messages to the correct actor, depending on the value of the input field, and will create a child actor for a value that it did not see before.
+The `GroupByActor` is a technical [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) that can partition an event stream based on unique values of an input field. The `GroupByActor` will relay messages to the correct actor, depending on the value of the input field, and will create a child actor for values that it did not see before.
 
 ## Creating a GroupByActor
 The `GroupByActor` is not created directly. If an actor that supports grouping has the group by field specified in its constructor, a GroupByActor will be created. The `GroupByActor` will redirect the object to the correct actor for distinct values of the group by field.
