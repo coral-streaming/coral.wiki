@@ -15,6 +15,14 @@ The creation JSON of the HttpClientActor actor (see [Coral Actor](https://github
 The `HttpClientActor` is triggered by a JSON with the fields `url`, 'method' and 'payload'.
 It will perform a HTTP method on the given url with the given payload message.
 
+#### Example
+```json
+{
+  "url": "www.google.com",
+  "method": "GET",
+  "payload": ""
+}
+```
 ## Emit
 The `HttpClientActor` emits a json with the 'status', 'header' and 'body' of the respons of the http method that was triggered.
 
