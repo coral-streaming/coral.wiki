@@ -3,27 +3,20 @@ The `HttpClientActor` (HTTP client) is a [Coral Actor](https://github.com/coral-
 
 ## Creating a HttpClientActor
 The creation JSON of the HttpClientActor actor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `"type": "httpclient"`. This is the only field in the creating JSON for this actor.
-The `params` field has the following value:
-
-field  | type | required | description
-:----- | :---- | :--- | :------------
-`url` | string | yes | the name of the URL to post to
-
 
 #### Example
 ```json
 {
-  "type": "httpclient",
-  "params": { "url": "http://example.com/api/events/" }
+  "type": "httpclient"
 }
 ```
 
 ## Trigger
-The `HttpClientActor` is triggered by a JSON with the field `outlier` (to be generalized).
-If the outlier field is `true` it will post the received JSON to the specified URL.
+The `HttpClientActor` is triggered by a JSON with the fields `url`, 'method' and 'payload'.
+It will perform a HTTP method on the given url with the given payload message.
 
 ## Emit
-The `HttpClientActor` emits nothing.
+The `HttpClientActor` emits a json with the 'status', 'header' and 'body' of the respons of the http method that was triggered.
 
 ## State
 The `HttpClientActor` does not keep a state
