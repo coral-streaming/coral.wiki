@@ -14,6 +14,12 @@ The creation JSON of the HttpClientActor actor (see [Coral Actor](https://github
 ## Trigger
 The `HttpClientActor` is triggered by a JSON with the fields '**url**', '**method**' and '**payload**'.
 It will perform a HTTP method on the given url with the given payload message.
+Currently the client supports the following HTTP methods:
+
+POST
+GET
+PUT
+DELETE
 
 #### Example
 ```json
