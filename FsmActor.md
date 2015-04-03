@@ -44,6 +44,10 @@ Note that the initial state _s0_ must be a valid key in the table.
 The `FsmActor` only does useful work if the trigger is connected.
 The actor checks for the key field and changes state if appropriate.
 
+#### Example
+Taking the example constructor above, the initial state is `normal`. Now if a trigger JSON contains `"transactionsize": "x-large"` then the state will change to `suspicious`.
+Another trigger with the same `"transactionsize": "x-large"` will now change to state to `alarm`.
+
 ## Emit
 The `FsmActor` emits nothing. Only the state provides information.
 
