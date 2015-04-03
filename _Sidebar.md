@@ -9,6 +9,7 @@
   * [FsmActor][fsmactor]
   * [GeneratorActor][generatoractor]
   * [GroupByActor][groupbyactor]
+  * [HttpBroadcastActor][httpbroadcastactor]
   * [HttpClientActor][httpclientactor]
   * [LookupActor][lookupactor]
   * [StatsActor][statsactor]
@@ -27,6 +28,7 @@
 [cassandraactor]: https://github.com/coral-streaming/coral/wiki/CassandraActor
 [generatoractor]: https://github.com/coral-streaming/coral/wiki/GeneratorActor
 [groupbyactor]: https://github.com/coral-streaming/coral/wiki/GroupByActor
+[httpbroadcastactor]: https://github.com/coral-streaming/coral/wiki/HttpBroadcastActor
 [httpclientactor]: https://github.com/coral-streaming/coral/wiki/HttpClientActor
 [lookupactor]: https://github.com/coral-streaming/coral/wiki/LookupActor
 [statsactor]: https://github.com/coral-streaming/coral/wiki/StatsActor
