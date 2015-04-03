@@ -7,6 +7,7 @@ name         | class | description
 :----------- | :---- | :----------
 `cassandra`  | [CassandraActor](https://github.com/coral-streaming/coral/wiki/CassandraActor) | connect to a Cassandra datasource
 `fsm`        | [FsmActor](https://github.com/coral-streaming/coral/wiki/FsmActor) | select a state according to key
+`generator` | [GeneratorActor](https://github.com/coral-streaming/coral/wiki/GeneratorActor) | generate data from template
 `group`      | [GroupByActor](https://github.com/coral-streaming/coral/wiki/GroupByActor) | partition the stream
 `httpbroadcast` | [HttpBroadcastActor](https://github.com/coral-streaming/coral/wiki/HttpBroadcastActor) | pass (HTTP supplied) JSON to other actors
 `httpclient` | [HttpClientActor](https://github.com/coral-streaming/coral/wiki/HttpClientActor) | post to a service URL
