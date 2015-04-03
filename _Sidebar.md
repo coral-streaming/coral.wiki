@@ -6,6 +6,7 @@
   * [Architecture][architecture]
 3. [Actors][actors]
   * [CassandraActor][cassandraactor]
+  * [FsmActor][fsmactor]
   * [GeneratorActor][generatoractor]
   * [GroupByActor][groupbyactor]
   * [HttpClientActor][httpclientactor]
@@ -15,7 +16,6 @@
   * [UnlistActor][unlistactor]
   * [WindowActor][windowactor]
   * [ZscoreActor][zscoreactor]
-  * [FsmActor][fsmactor]
 
 [home]: https://github.com/coral-streaming/coral/wiki
 [introduction]: https://github.com/coral-streaming/coral/wiki/Introduction
