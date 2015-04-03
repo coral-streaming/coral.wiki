@@ -8,6 +8,7 @@ name         | class | description
 `cassandra`  | [CassandraActor](https://github.com/coral-streaming/coral/wiki/CassandraActor) | connect to a Cassandra datasource
 `fsm`        | [FsmActor](https://github.com/coral-streaming/coral/wiki/FsmActor) | select a state according to key
 `group`      | [GroupByActor](https://github.com/coral-streaming/coral/wiki/GroupByActor) | partition the stream
+`httpbroadcast` | [HttpBroadcastActor](https://github.com/coral-streaming/coral/wiki/HttpBroadcastActor) | pass (HTTP supplied) JSON to other actors
 `httpclient` | [HttpClientActor](https://github.com/coral-streaming/coral/wiki/HttpClientActor) | post to a service URL
 `httpserver` | [HttpServerActor](https://github.com/coral-streaming/coral/wiki/HttpServerActor) | read an HTTP stream
 `lookup`     | [LookupActor](https://github.com/coral-streaming/coral/wiki/LookupActor) | find data for a key value
