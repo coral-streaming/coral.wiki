@@ -19,7 +19,7 @@
 
 [home]: https://github.com/coral-streaming/coral/wiki
 [introduction]: https://github.com/coral-streaming/coral/wiki/Introduction
-[overview]: https://github.com/coral-streaming/coral/wiki/Overview
+[overview]: https://github.com/coral-streaming/coral/wiki#overview
 [whycoral]: https://github.com/coral-streaming/coral/wiki#why-coral
 [coralstreaming]: https://github.com/coral-streaming/coral/wiki#coral-streaming-analytics
 [architecture]: https://github.com/coral-streaming/coral/wiki#architecture
