@@ -38,10 +38,11 @@
 [unlistactor]: https://github.com/coral-streaming/coral/wiki/UnlistActor
 [windowactor]: https://github.com/coral-streaming/coral/wiki/WindowActor
 [zscoreactor]: https://github.com/coral-streaming/coral/wiki/ZscoreActor
-[downloading]: https://github.com/coral-streaming/coral/wiki/Downloading
-[compiling]: https://github.com/coral-streaming/coral/wiki/Compiling
-[starting]: https://github.com/coral-streaming/coral/wiki/Starting
-[running]: https://github.com/coral-streaming/coral/wiki/Running
+[gettingstarted]: https://github.com/coral-streaming/coral/wiki/GettingStarted
+[downloading]: https://github.com/coral-streaming/coral/wiki/GettingStarted#Downloading
+[compiling]: https://github.com/coral-streaming/coral/wiki/GettingStarted#Compiling
+[starting]: https://github.com/coral-streaming/coral/wiki/GettingStarted#Starting
+[running]: https://github.com/coral-streaming/coral/wiki/GettingStarted#Running
 
 # Overview
 Coral is a real-time analytics and data science platform. It transforms streaming events and extract patterns from data via RESTful APIs. Built on Spray, Akka and Spark. It can be used to collect and process events in realtime to provide key insights and enable systems to act in milliseconds. Coral provides a way to define event-driven dataflows by means of RESTful webapi calls. A library of ready-made processing elements (aka coral actors) is available for basic functions such as filtering, expressions, database accesses, and statistical operators. Event processing can be defined as a set of run-time coral actors. Coral scales to millions of events per second with high availability.
