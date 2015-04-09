@@ -75,3 +75,14 @@ Group the statistics by the value of the trigger-field `tag`.
   }
 }
 ```
+
+## Using your own Coral actors
+When the provided Coral actors or a combination of them don't provide the functionality you need, you can write your own Coral actor and use it. To do this, you need to create a factory that extends the ActorPropFactory trait. See for an example the DefaultActorPropFactory.
+
+Next, you create a jar with your Coral actor(s) and your factory and add this jar to the classpath. To configure the Coral platform to use your factory, add the following to the application.conf:
+```
+injections {
+    actorPropFactories = ["mypackage.MyFactory"]
+}
+```
+You can define more than one factory. When looking for a Coral actor by name, the search order is the order in which the factories are given. Before searching in user defined factories, the default factory with the provided Coral actors is searched for a given Coral actor name, so it is not possible to redefine one of the provided actors.
