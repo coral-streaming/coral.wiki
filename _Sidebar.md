@@ -12,6 +12,7 @@
   * [HttpBroadcastActor][httpbroadcastactor]
   * [HttpClientActor][httpclientactor]
   * [LookupActor][lookupactor]
+  * [SampleActor][sampleactor]
   * [StatsActor][statsactor]
   * [ThresholdActor][thresholdactor]
   * [UnlistActor][unlistactor]
@@ -31,6 +32,7 @@
 [httpbroadcastactor]: https://github.com/coral-streaming/coral/wiki/HttpBroadcastActor
 [httpclientactor]: https://github.com/coral-streaming/coral/wiki/HttpClientActor
 [lookupactor]: https://github.com/coral-streaming/coral/wiki/LookupActor
+[sampleactor]: https://github.com/coral-streaming/coral/wiki/SampleActor
 [statsactor]: https://github.com/coral-streaming/coral/wiki/StatsActor
 [thresholdactor]: https://github.com/coral-streaming/coral/wiki/ThresholdActor
 [unlistactor]: https://github.com/coral-streaming/coral/wiki/UnlistActor
