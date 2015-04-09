@@ -77,7 +77,7 @@ Group the statistics by the value of the trigger-field `tag`.
 ```
 
 ## Using your own Coral actors
-When the provided Coral actors or a combination of them don't provide the functionality you need, you can write your own Coral actor and use it. To do this, you need to create a factory that extends the ActorPropFactory trait. See for an example the DefaultActorPropFactory.
+When the provided Coral actors or a combination of them don't provide the functionality you need, you can write your own Coral actor and use it. To use your own Coral actor, you need to create a factory that extends the ActorPropFactory trait. See for an example the DefaultActorPropFactory, which contains all the provided Coral actors.
 
 Next, you create a jar with your Coral actor(s) and your factory and add this jar to the classpath. To configure the Coral platform to use your factory, add the following to the application.conf:
 ```
