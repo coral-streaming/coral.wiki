@@ -6,7 +6,7 @@ This guide helps you to get started with the Coral platform. It shows how to che
 
 #### Prerequisites
 
-**Git** is required to download the latest version of the Coral platform. Git can be downloaded [here][http://git-scm.com].
+**Git** is required to download the latest version of the Coral platform. Git can be downloaded [here](http://git-scm.com).
 
 **SBT** 0.13.x is required to run the Coral platform. Follow the instructions on how to install SBT on [this][http://www.scala-sbt.org] link. Scala will be downloaded automatically if SBT is run for the first time.
 
