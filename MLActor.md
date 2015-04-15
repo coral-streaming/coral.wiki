@@ -7,8 +7,8 @@ The `params` value contains the following fields:
 
 field  | type | required | description
 :----- | :---- | :--- | :------------
-`` | Double | yes | 
-`` | Double object | yes | 
+`model ` | Vector[Double] | yes | 
+`` | Double  | yes | 
 `` | Double | yes | 
 
 The `` field in the constructor defines the behavior of the `MLActor`.
