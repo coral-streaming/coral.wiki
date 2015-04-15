@@ -1,4 +1,4 @@
-# LinearRegression
+# LinearRegressionActor
 The `LinearRegression` is a [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) which performs prediction on the streaming data, based on the behavior of past observations. 
 
 ## Creating a LinearRegressionActor
