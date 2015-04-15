@@ -51,10 +51,5 @@ The `LinearRegressionActor` emits the predicted score. It looks like the followi
 ## State
 The `LinearRegressionActor` does not keep any state.
 
-field |type| description
-:--- | :--- | :---
-`score` | Double | the prediction score of the streaming data
-
-
 ## Collect
 The `LinearRegressionActor` does not collect state from other actors.
