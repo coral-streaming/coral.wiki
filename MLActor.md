@@ -38,5 +38,10 @@ The `MLActor` emits nothing. Only the state provides information..
 ## State
 The `MLActor` keeps the prediction score as state.
 
+field |type| description
+:--- | :--- | :---
+`amount` | Double | the amount 
+
+
 ## Collect
 The `MLActor` does not collect state from other actors.
