@@ -7,7 +7,7 @@ The `params` value contains the following fields:
 
 field  | type | required | description
 :----- | :---- | :--- | :------------
-`features` | Array[JObject] | yes | An array containing the feature names and coefficients of the model. 
+`features` | JObject | yes | An array containing the feature names and coefficients of the model. 
 `intercept` | Double | yes | The intercept of the linear regression model.
 
 #### Example
