@@ -15,8 +15,8 @@ field  | type | required | description
 {
   "type": "linearregression",
   "params": {
+    "intercept": 3.972,
     "features": {
-      "intercept": 3.972,
       "salary": 0.47353,
       "tnxcount1month": 1.86766,
       "age": 4.52352
