@@ -20,7 +20,7 @@ field  | type | required | description
       "salary": 0.47353,
       "tnxcount1month": 1.86766,
       "age": 4.52352
-    ]
+    }
 }
 ```
 
