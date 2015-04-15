@@ -7,7 +7,7 @@ The `params` value contains the following fields:
 
 field  | type | required | description
 :----- | :---- | :--- | :------------
-`inter` | String | yes | 
+`feature` | List[Double] | yes | 
 `` |   | yes | 
 `` | Double | yes | 
 
@@ -16,16 +16,13 @@ The `` field in the constructor defines the behavior of the `LinearRegressionAct
 #### Example
 ```json
 {
-  "type": "ML",
+  "type": "LinearRegression",
   "params": {
-    "key": "city",
-    "lookup": {
-      "amsterdam": { "country": "netherlands", "population": 800000 },
-      "vancouver": { "country": "canada", "population": 600000 }
-    },
-    "function": "enrich"
-  }
-}
+    "salary": 1000,
+    "transactions in 1-month": 200
+    "age": 23
+    }
+} 
 ```
 
 
