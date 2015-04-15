@@ -7,33 +7,49 @@ The `params` value contains the following fields:
 
 field  | type | required | description
 :----- | :---- | :--- | :------------
-`feature` | List[Double] | yes | 
-`` |   | yes | 
-`` | Double | yes | 
-
-The `` field in the constructor defines the behavior of the `LinearRegressionActor`.
+`features` | Array[JObject] | yes | An array containing the feature names and coefficients of the model. 
+`intercept` | Double | yes | The intercept of the linear regression model.
 
 #### Example
 ```json
 {
-  "type": "LinearRegression",
+  "type": "linearregression",
   "params": {
-    "salary": 1000,
-    "transactions in 1-month": 200
-    "age": 23
+    "features": {
+      "intercept": 3.972,
+      "salary": 0.47353,
+      "tnxcount1month": 1.86766,
+      "age": 4.52352
     }
-} 
+}
 ```
 
-
 ## Trigger
-The `LinearRegressionActor` accepts any JSON as trigger. 
+The `LinearRegressionActor` accepts JSON objects that contain the fields that were defined in the constructor. 
+An example of a JSON object that comes in is as follows:
+
+```json
+{
+  "salary": 3000,
+  "tnxcount1month": 25,
+  "age": 30
+}
+```
+
+Based on this input object, the LinearRegressionActor would calculate the following:
+The score that is calculated is .
 
 ## Emit
-The `LinearRegressionActor` emits nothing. Only the state provides information..
+The `LinearRegressionActor` emits the predicted score. It looks like the following:
+
+```json
+{
+   "score": 1.49376
+}
+```
 
 ## State
-The `LinearRegressionActor` keeps the prediction score as state.
+The `LinearRegressionActor` does not keep any state.
 
 field |type| description
 :--- | :--- | :---
