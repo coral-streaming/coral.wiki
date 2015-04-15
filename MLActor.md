@@ -1,5 +1,5 @@
 # MLActor
-The `MLActor` is a [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) which perfoms prediction on streaming data, based on the behavior of past observations. 
+The `MLActor` is a [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors) which perfoms prediction on the streaming data, based on the behavior of past observations. 
 
 ## Creating a MLActor
 The creation JSON of the MLActor actor (see [Coral Actor](https://github.com/coral-streaming/coral/wiki/Coral-Actors)) has `"type": "ML"`.
