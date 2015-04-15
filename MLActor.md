@@ -26,6 +26,8 @@ The `` field in the constructor defines the behavior of the `MLActor`.
     "function": "enrich"
   }
 }
+```
+
 
 ## Trigger
 The `MLActor` accepts any JSON as trigger. 
