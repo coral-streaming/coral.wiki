@@ -18,6 +18,7 @@
   * [UnlistActor][unlistactor]
   * [WindowActor][windowactor]
   * [ZscoreActor][zscoreactor]
+  * [LinearRegressionActor][linearregressionactor]
 
 [home]: https://github.com/coral-streaming/coral/wiki
 [introduction]: https://github.com/coral-streaming/coral/wiki/Introduction
@@ -39,3 +40,4 @@
 [windowactor]: https://github.com/coral-streaming/coral/wiki/WindowActor
 [zscoreactor]: https://github.com/coral-streaming/coral/wiki/ZscoreActor
 [fsmactor]: https://github.com/coral-streaming/coral/wiki/FsmActor
+[linearregressionactor]: https://github.com/coral-streaming/coral/wiki/LinearRegressionActor
