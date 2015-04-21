@@ -7,7 +7,7 @@ The `params` value contains the following fields:
 
 field  | type | required | description
 :----- | :---- | :--- | :------------
-`features` | JObject | yes | An object containing the feature names and coefficients of the model. 
+`weights` | JObject | yes | An object containing the feature names and coefficients of the model. 
 `intercept` | Double | yes | The intercept of the linear regression model.
 
 #### Example
