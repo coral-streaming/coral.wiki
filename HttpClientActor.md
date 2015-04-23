@@ -24,7 +24,7 @@ DELETE
 #### Example
 ```json
 {
-  "url": "www.google.com",
+  "url": "http://www.google.com",
   "method": "GET",
   "payload": ""
 }
